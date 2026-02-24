@@ -1,0 +1,5 @@
+{
+  "name": "SeatMap Pro",
+  "description": "High-performance interactive seat map engine with LOD rendering, spatial indexing, and heatmap analytics.",
+  "requestFramePermissions": []
+}
